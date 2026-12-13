@@ -41,7 +41,7 @@ ufw enable
 ```
 
 > [!info] Teleport ports
-> If running [[Teleport]] *(to write)*, leave ports `3022`, `3023`, and `3025` open.
+> If running Teleport *(to write)*, leave ports `3022`, `3023`, and `3025` open.
 
 ## Files & disk
 

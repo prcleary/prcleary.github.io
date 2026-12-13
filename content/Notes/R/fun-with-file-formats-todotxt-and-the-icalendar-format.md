@@ -6,7 +6,7 @@ tags:
   - productivity
 ---
 
-After careful pruning, I have 600+ tasks that I need to move into my [[Getting Things Done, the todo.txt format and the quest for the perfect productivity system]].
+After careful pruning, I have 600+ tasks that I need to move into my [[getting-things-done-the-todotxt-format-and-the-quest-for-the-perfect-productivity-system|Getting Things Done, the todo.txt format and the quest for the perfect productivity system]].
 
 If I can convert my todo.txt file into [iCalendar format](https://pinboard.in/search/u:prcleary?query=icalendar) I can then import that into Nextcloud. Strangely, you can't import tasks directly into the Nextcloud Tasks app, but if you import tasks into the Calendar app (Calendar settings/Import calendar) they will then appear in the Tasks app.
 

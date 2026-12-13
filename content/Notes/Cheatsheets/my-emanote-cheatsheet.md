@@ -8,7 +8,7 @@ date: 2026-04-08
 # My Emanote cheatsheet
 
 > [!warning] Archived
-> This cheatsheet documents [[Emanote]], which I used as the generator for an earlier version of this site. 
+> This cheatsheet documents [[setting-up-emanote|Emanote]], which I used as the generator for an earlier version of this site. 
 
 Uses standard Markdown.
 
