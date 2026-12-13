@@ -46,7 +46,7 @@ configuration:
   contentIndex:
     enableSiteMap: true
     enableRSS: true
-    rssFullHtml: true
+    rssFullHtml: false
     rssLimit: 1
 plugins:
   - source: "@quartz-community/created-modified-date"
