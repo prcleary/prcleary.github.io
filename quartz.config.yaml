@@ -45,7 +45,7 @@ configuration:
     markdownLinkResolution: shortest
   contentIndex:
     enableSiteMap: true
-    enableRSS: true
+    enableRSS: false
     rssFullHtml: false
     rssLimit: 1
 plugins:
