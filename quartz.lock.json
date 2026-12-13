@@ -2,10 +2,11 @@
   "version": "1.0.0",
   "plugins": {
     "quartz-code-runner": {
-      "source": "/home/paul/quartz-code-runner",
-      "resolved": "/home/paul/quartz-code-runner",
-      "commit": "local",
-      "installedAt": "2026-12-13T11:35:05.393Z"
+      "source": "github:prcleary/quartz-code-runner#v0.1.0",
+      "resolved": "https://github.com/prcleary/quartz-code-runner.git",
+      "commit": "13a97150145417a45e24746876992ebae4b81890",
+      "ref": "v0.1.0",
+      "installedAt": "2026-12-13T13:02:31.975Z"
     }
   }
 }

@@ -252,7 +252,7 @@ plugins:
       position: afterBody
       priority: 50
       display: all
-  - source: /home/paul/quartz-code-runner
+  - source: github:prcleary/quartz-code-runner#v0.1.0
     enabled: true
     options:
       rPackages:
