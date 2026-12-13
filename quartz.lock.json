@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "quartz-code-runner": {
+      "source": "/home/paul/quartz-code-runner",
+      "resolved": "/home/paul/quartz-code-runner",
+      "commit": "local",
+      "installedAt": "2026-12-13T11:35:05.393Z"
+    }
+  }
+}

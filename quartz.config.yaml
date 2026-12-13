@@ -252,6 +252,20 @@ plugins:
       position: afterBody
       priority: 50
       display: all
+  - source: /home/paul/quartz-code-runner
+    enabled: true
+    options:
+      rPackages:
+        - data.table
+        - ggplot2
+      pythonPackages:
+        - numpy
+        - pandas
+        - matplotlib
+      autoRun: false
+      webRVersion: 0.6.1
+      pyodideVersion: 314.0.8
+    order: 50
 layout:
   groups:
     toolbar:
