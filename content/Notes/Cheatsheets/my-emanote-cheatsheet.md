@@ -14,7 +14,24 @@ Uses standard Markdown.
 
 ## Frontmatter
 
-[... body unchanged ...]
+YAML metadata at the top of the file, between `---` fences:
+
+```yaml
+---
+title: My nerdy blog page
+date: 2023-03-08
+order: -5
+slug: my-nerdy-blog-page
+tags:
+  - blog
+---
+```
+
+- `title` — the page title.
+- `date` — ISO format `YYYY-MM-DD`. Naming files `2023-03-08.md` sorts them chronologically.
+- `order` — sidebar positioning (lower = higher up).
+- `slug` — controls the URL.
+- `tags` — group content; each tag gets its own RSS feed.
 
 ## Local images
 
