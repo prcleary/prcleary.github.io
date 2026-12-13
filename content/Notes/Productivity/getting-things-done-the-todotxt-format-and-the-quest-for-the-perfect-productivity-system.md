@@ -56,7 +56,7 @@ The things I like about this system are:
 
 - it is simple and low-tech
 - it is very quick to add tasks, prioritise, search
-- there is a plug-in for my preferred text editor (<<tag Vim>>), which provides additional functionality such as sorting by project, saving done tasks to a separate file, or creating recurring tasks like putting the bins out
+- there is a plug-in for my preferred text editor Vim, which provides additional functionality such as sorting by project, saving done tasks to a separate file, or creating recurring tasks like putting the bins out
 - there are some good mobile apps that can handle todo.txt files, which can also sync with something like Dropbox or Nextcloud.
 	- the one I have used most is [Simpletask](https://f-droid.org/en/packages/nl.mpcjanssen.simpletask/)
 

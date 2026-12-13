@@ -6,7 +6,8 @@ Hello! I'm **Paul Cleary**, a UK epidemiologist working in public health and glo
 ## What you'll find here
 
 - My [[Blog|blog]]
-- Notes (e.g. on [[Notes/Booknotes/reading|books I am reading]]), which I am starting to organise in Obsidian
+- Notes (e.g. on [[Notes/Booknotes/reading|books I am reading]])
+- My [[Blogroll]]
 
 [Email](mailto:blog@paulcleary.net) [GitHub](https://github.com/prcleary) [RSS](https://prcleary.github.io/index.xml)
 
